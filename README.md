@@ -6,3 +6,4 @@ Workspace visual para gestão de agentes virtuais, setores, tarefas, reuniões e
 - React
 - Vite
 - JavaScript
+- 
